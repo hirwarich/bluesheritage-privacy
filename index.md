@@ -1,84 +1,79 @@
 # Privacy Policy — Blues Heritage: Chelsea Fans
 
+**Last updated: December 3, 2026**
+
 Blues Heritage: Chelsea Fans is an independent, unofficial football history and trivia application. It is not affiliated with, endorsed by, or associated with Chelsea Football Club.
 
-## 1. Personal information
+This policy explains what information the app stores on your device and what information Google services may process when enabled.
 
-Blues Heritage does not require users to create an account or directly provide personal information such as their name, email address or phone number.
+## 1. Accounts and personal information
 
-Third-party services integrated into the application may collect certain information as described below.
+Blues Heritage does not require an account. You do not need to provide your name, email address, phone number or username to use the app.
 
-## 2. Local data storage
+The app asks for your date of birth to determine whether Google Analytics and Google Mobile Ads may be used. The date is checked on your device, is not saved, and is not sent to us or Google. The app stores only a local eligibility result: adult, under 18, or unknown.
 
-The application stores certain information locally on your device, including:
+## 2. Age safeguards
 
-- Game progress and scores.
-- Experience points, ranks and achievements.
-- Daily challenge progress and streaks.
-- Application settings and preferences.
+The app’s intended audience includes teens and adults. Google Analytics and Google Mobile Ads are not initialized, and the app does not request analytics or advertising services, for users determined to be under 18 or whose age is unknown.
 
-This information can be removed by clearing the application's data or uninstalling the application.
+Eligible adults may receive analytics or non-personalized ads subject to the privacy choices and consent rules that apply to them. You can update your age information in the app’s Settings.
 
-## 3. Analytics
+## 3. Information stored on your device
 
-Blues Heritage uses Google Firebase Analytics to understand how the application is used, identify areas for improvement and evaluate feature performance.
+The app stores game points, ranks, completed challenge progress, game statistics, app preferences, age-eligibility status and privacy choices in app-private storage.
 
-Firebase Analytics may collect information such as device characteristics, application usage, approximate location, session activity and application instance identifiers.
+This information is not synchronized to a Blues Heritage account or included in Android backup or device transfer. It remains on your device until you clear the app’s storage or uninstall the app. The app does not send game progress or age-eligibility status to us.
 
-## 4. Advertising
+## 4. Analytics
 
-Blues Heritage uses Google AdMob to display advertisements.
+Blues Heritage uses Google Firebase Analytics to understand general app usage, such as app opens, screen views, historical-record visits, game starts and completions, and rank progression. Analytics events do not include your date of birth, name, free-text answers or account information.
 
-Google and its advertising partners may process information such as device identifiers, IP addresses, advertising identifiers, application interactions and diagnostic information to deliver, measure and manage advertisements.
+Analytics starts disabled. For eligible adults, it may be enabled after the app refreshes consent information and the applicable privacy settings allow collection. In regions where consent is required, declining or withdrawing consent disables Analytics. Applicable U.S. privacy opt-outs also disable Analytics. Where consent-mode rules do not apply, Analytics may be enabled for eligible adults.
 
-Advertising is subject to applicable privacy requirements, consent choices and age-related safeguards.
+Google may process app interactions, device or app-instance identifiers, approximate location inferred from an IP address, and diagnostic information. The app does not request device location permission. The app disables Android Advertising ID collection.
 
-## 5. Consent and privacy choices
+## 5. Advertising
 
-The application uses Google's User Messaging Platform (UMP) to present applicable privacy and consent messages.
+Blues Heritage uses Google Mobile Ads to show non-personalized advertising. The app currently places a banner in History and may show an interstitial after completed game sessions, subject to frequency limits.
 
-Where required, users can manage or update their advertising privacy choices through the application's Settings screen.
+Ads are requested only for eligible adults and only when Google’s consent tools allow them. Under-18 and unknown-age users do not initialize the advertising SDK or receive ad requests.
 
-Advertising consent choices do not necessarily disable separately configured analytics services.
+Google may process information such as IP address, app interactions, diagnostic information and device or app identifiers for advertising, measurement, analytics and fraud prevention. The app disables Android Advertising ID collection, but Google services may still process other identifiers, such as app-instance or App Set IDs.
 
-## 6. Children's privacy
+Google states that information collected by its Mobile Ads SDK is encrypted in transit using TLS. Google’s services process information under their own privacy and retention policies.
 
-Blues Heritage does not require users to submit personal information directly.
+## 6. Consent and privacy choices
 
-Advertising and data processing involving children are subject to applicable legal requirements and Google Play policies.
+The app uses Google’s User Messaging Platform (UMP) to present privacy messages that apply to your location. You can review or change available privacy choices from Settings. Where the UMP privacy-options control is presented, it can be used to withdraw or update those choices.
 
-If you believe that personal information relating to a child has been collected improperly, please contact us.
+The app uses Google Consent Mode to apply relevant choices to Analytics. Applicable U.S. privacy signals are also checked before Analytics collection is enabled. Privacy signals needed to apply your choices may be stored on your device and included with an ad request.
 
-## 7. Third-party services
+Ads are configured as non-personalized. Non-personalized ads may still use information for ad delivery, frequency limits, measurement and fraud prevention.
 
-The application integrates Google services that process information according to their respective privacy policies.
+## 7. Data retention and deletion
 
-For more information, visit:
+Google Analytics is configured to retain event-level data for **2 months** and user-level data for **14 months**. The user-level retention period resets when there is new user activity. Aggregated statistical reports may be retained for longer.
 
-- Google Privacy Policy: https://policies.google.com/privacy
-- Google Partner Sites and Apps: https://policies.google.com/technologies/partner-sites
-- Firebase Privacy and Security: https://firebase.google.com/support/privacy
+Game progress, preferences and age eligibility are stored locally on your device. They remain until you clear the app’s storage or uninstall it.
 
-## 8. External links
+Advertising data processed by Google is subject to Google’s privacy and data-retention policies.
 
-Blues Heritage may contain links to external websites and historical information sources. These websites operate independently and are governed by their own privacy policies.
+## 8. Third-party services
 
-## 9. Data retention and deletion
+The app integrates Google Firebase Analytics, Google Mobile Ads and Google’s User Messaging Platform. These services process information according to their own policies:
 
-Locally stored application data remains on your device until it is cleared or the application is uninstalled.
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [Google advertising and partner technologies](https://policies.google.com/technologies/partner-sites)
+- [Firebase privacy and security](https://firebase.google.com/support/privacy)
 
-Information processed by third-party services is retained according to their respective policies and applicable requirements.
+The app also contains links to external websites and historical information sources. Those sites operate independently and have their own privacy policies.
 
-Users may contact the developer with questions or requests concerning their privacy and personal information.
+## 9. Changes to this policy
 
-## 10. Changes to this privacy policy
+This policy may be updated to reflect changes to the app, its services or applicable requirements. The latest version will be available at this page.
 
-This privacy policy may be updated to reflect changes to the application, its services or applicable legal requirements.
+## 10. Contact
 
-The latest version will remain available on this page.
+For questions or concerns about this policy, contact:
 
-## 11. Contact
-
-For questions or concerns regarding this privacy policy, please contact:
-
-virgotric@gmail.com
+**virgotric@gmail.com**
