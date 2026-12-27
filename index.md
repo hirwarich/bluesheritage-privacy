@@ -1,6 +1,6 @@
 # Privacy Policy — Blues Heritage: Chelsea Fans
 
-**Last updated: December 3, 2026**
+**Last updated: December 27, 2026**
 
 Blues Heritage: Chelsea Fans is an independent, unofficial football history and trivia application. It is not affiliated with, endorsed by, or associated with Chelsea Football Club.
 
@@ -10,23 +10,23 @@ This policy explains what information the app stores on your device and what inf
 
 Blues Heritage does not require an account. You do not need to provide your name, email address, phone number or username to use the app.
 
-The app asks for your date of birth to determine whether Google Analytics and Google Mobile Ads may be used. The date is checked on your device, is not saved, and is not sent to us or Google. The app stores only a local eligibility result: adult, under 18, or unknown.
+The app asks you to select an age group: under 18, 18 or older, or prefer not to say. It does not request your date of birth. Your selection is saved only on this device and is not sent to us or Google.
 
 ## 2. Age safeguards
 
-The app’s intended audience includes teens and adults. Google Analytics and Google Mobile Ads are not initialized, and the app does not request analytics or advertising services, for users determined to be under 18 or whose age is unknown.
+The app’s intended audience includes teens and adults. Google Analytics and Google Mobile Ads are not initialized, and the app does not request analytics or advertising services, when the selected group is under 18 or age is not provided.
 
-Eligible adults may receive analytics or non-personalized ads subject to the privacy choices and consent rules that apply to them. You can update your age information in the app’s Settings.
+Adults may receive analytics or non-personalized ads subject to the privacy choices and consent rules that apply to them. You can update the age group in the app’s Settings.
 
 ## 3. Information stored on your device
 
-The app stores game points, ranks, completed challenge progress, game statistics, app preferences, age-eligibility status and privacy choices in app-private storage.
+The app stores game points, ranks, completed challenge progress, game statistics, app preferences, the selected age group and privacy choices in app-private storage.
 
 This information is not synchronized to a Blues Heritage account or included in Android backup or device transfer. It remains on your device until you clear the app’s storage or uninstall the app. The app does not send game progress or age-eligibility status to us.
 
 ## 4. Analytics
 
-Blues Heritage uses Google Firebase Analytics to understand general app usage, such as app opens, screen views, historical-record visits, game starts and completions, and rank progression. Analytics events do not include your date of birth, name, free-text answers or account information.
+Blues Heritage uses Google Firebase Analytics to understand general app usage, such as app opens, screen views, historical-record visits, game starts and completions, and rank progression. Analytics events do not include your age-group selection, name, free-text answers or account information.
 
 Analytics starts disabled. For eligible adults, it may be enabled after the app refreshes consent information and the applicable privacy settings allow collection. In regions where consent is required, declining or withdrawing consent disables Analytics. Applicable U.S. privacy opt-outs also disable Analytics. Where consent-mode rules do not apply, Analytics may be enabled for eligible adults.
 
@@ -34,9 +34,9 @@ Google may process app interactions, device or app-instance identifiers, approxi
 
 ## 5. Advertising
 
-Blues Heritage uses Google Mobile Ads to show non-personalized advertising. The app currently places a banner in History and may show an interstitial after completed game sessions, subject to frequency limits.
+Blues Heritage uses Google Mobile Ads to show non-personalized advertising. Banner ads may appear in History and at the bottom of player, season and manager detail screens. The app may show an interstitial after every three uniquely completed game sessions, subject to a five-minute cooldown. Ads do not appear at startup or during active gameplay.
 
-Ads are requested only for eligible adults and only when Google’s consent tools allow them. Under-18 and unknown-age users do not initialize the advertising SDK or receive ad requests.
+Ads are requested only for adults and only when Google’s consent tools allow them. Under-18 and users who do not provide an age group do not initialize the advertising SDK or receive ad requests.
 
 Google may process information such as IP address, app interactions, diagnostic information and device or app identifiers for advertising, measurement, analytics and fraud prevention. The app disables Android Advertising ID collection, but Google services may still process other identifiers, such as app-instance or App Set IDs.
 
@@ -44,7 +44,7 @@ Google states that information collected by its Mobile Ads SDK is encrypted in t
 
 ## 6. Consent and privacy choices
 
-The app uses Google’s User Messaging Platform (UMP) to present privacy messages that apply to your location. You can review or change available privacy choices from Settings. Where the UMP privacy-options control is presented, it can be used to withdraw or update those choices.
+The app uses Google’s User Messaging Platform (UMP) to present privacy messages that apply to your location. You can review or change available privacy choices from Settings. Where the UMP privacy-options control is presented, it can be used to withdraw or update those choices. The app checks the selected age group before requesting consent or starting advertising and analytics services.
 
 The app uses Google Consent Mode to apply relevant choices to Analytics. Applicable U.S. privacy signals are also checked before Analytics collection is enabled. Privacy signals needed to apply your choices may be stored on your device and included with an ad request.
 
@@ -54,7 +54,7 @@ Ads are configured as non-personalized. Non-personalized ads may still use infor
 
 Google Analytics is configured to retain event-level data for **2 months** and user-level data for **14 months**. The user-level retention period resets when there is new user activity. Aggregated statistical reports may be retained for longer.
 
-Game progress, preferences and age eligibility are stored locally on your device. They remain until you clear the app’s storage or uninstall it.
+Game progress, preferences and the selected age group are stored locally on your device. They remain until you clear the app’s storage or uninstall it.
 
 Advertising data processed by Google is subject to Google’s privacy and data-retention policies.
 
