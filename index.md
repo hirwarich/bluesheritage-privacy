@@ -10,17 +10,17 @@ This policy explains what information the app stores on your device and what inf
 
 Blues Heritage does not require an account. You do not need to provide your name, email address, phone number or username to use the app.
 
-The app asks for a date of birth to determine whether the user is under 18 or an adult. The date is processed on the device and is not saved or sent to us or Google. The derived age-eligibility choice, including “prefer not to say,” is stored only on this device.
+The app asks you to choose an age group: under 18, 18 or older, or prefer not to say. Your choice is saved only on this device and is not sent to us or Google.
 
 ## 2. Age safeguards
 
-The app’s intended audience includes teens and adults. Google Analytics and Google Mobile Ads are not initialized, and the app does not request analytics or advertising services, when the derived eligibility is under 18 or age is not provided.
+The app’s intended audience includes teens and adults. Google Analytics and Google Mobile Ads are not initialized, and the app does not request analytics or advertising services, when the selected group is under 18 or age is not provided.
 
 Adults may receive analytics or non-personalized ads subject to the privacy choices and consent rules that apply to them. You can update the age group in the app’s Settings.
 
 ## 3. Information stored on your device
 
-The app stores game points, ranks, completed challenge progress, game statistics, app preferences, the derived age-eligibility choice and privacy choices in app-private storage.
+The app stores game points, ranks, completed challenge progress, game statistics, app preferences, the selected age group and privacy choices in app-private storage.
 
 This information is not synchronized to a Blues Heritage account or included in Android backup or device transfer. It remains on your device until you clear the app’s storage or uninstall the app. The app does not send game progress or age-eligibility status to us.
 
@@ -44,7 +44,7 @@ Google states that information collected by its Mobile Ads SDK is encrypted in t
 
 ## 6. Consent and privacy choices
 
-The app uses Google’s User Messaging Platform (UMP) to present privacy messages that apply to your location. You can review or change available privacy choices from Settings. Where the UMP privacy-options control is presented, it can be used to withdraw or update those choices. The app checks the derived age-eligibility choice before requesting consent or starting advertising and analytics services.
+The app uses Google’s User Messaging Platform (UMP) to present privacy messages that apply to your location. You can review or change available privacy choices from Settings. Where the UMP privacy-options control is presented, it can be used to withdraw or update those choices. The app checks the selected age group before requesting consent or starting advertising and analytics services.
 
 The app uses Google Consent Mode to apply relevant choices to Analytics. Applicable U.S. privacy signals are also checked before Analytics collection is enabled. Privacy signals needed to apply your choices may be stored on your device and included with an ad request.
 
@@ -54,7 +54,7 @@ Ads are configured as non-personalized. Non-personalized ads may still use infor
 
 Google Analytics is configured to retain event-level data for **2 months** and user-level data for **14 months**. The user-level retention period resets when there is new user activity. Aggregated statistical reports may be retained for longer.
 
-Game progress, preferences and the derived age-eligibility choice are stored locally on your device. They remain until you clear the app’s storage or uninstall it.
+Game progress, preferences and the selected age group are stored locally on your device. They remain until you clear the app’s storage or uninstall it.
 
 Advertising data processed by Google is subject to Google’s privacy and data-retention policies.
 
